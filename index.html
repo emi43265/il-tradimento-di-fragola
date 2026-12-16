@@ -270,121 +270,169 @@
       position: absolute;
       z-index: 2;
       top: 0;
-      left: 31px;
-      width: 91px;
-      height: 94px;
+      left: 24px;
+      width: 102px;
+      height: 100px;
       overflow: hidden;
-      border: 3px solid #a8d277;
-      border-radius: 48% 52% 47% 47%;
+      border: 4px solid #75a94f;
+      border-radius: 48% 52% 49% 48%;
       background:
-        radial-gradient(ellipse at 28% 42%, #18251a 0 2px, transparent 3px),
-        radial-gradient(ellipse at 70% 59%, #18251a 0 2px, transparent 3px),
-        radial-gradient(ellipse at 53% 24%, #18251a 0 2px, transparent 3px),
-        repeating-linear-gradient(105deg, #e7604d 0 16px, #a4d16e 17px 22px, #e7604d 23px 39px);
-      box-shadow: inset -10px -8px 0 rgba(68, 87, 43, .22), 0 10px 24px rgba(0,0,0,.24);
+        repeating-linear-gradient(105deg, #285b3c 0 11px, #83b35b 12px 17px, #285b3c 18px 29px);
+      box-shadow: inset -9px -8px 0 rgba(23, 50, 35, .28), 0 10px 24px rgba(0,0,0,.24);
     }
-    .melon-head::before {
+    .melon-face {
       position: absolute;
-      right: 23px;
-      bottom: 23px;
-      left: 23px;
+      inset: 9px 13px 10px;
+      border: 1px solid rgba(255, 171, 130, .72);
+      border-radius: 48% 52% 49% 47%;
+      background: radial-gradient(ellipse at 38% 28%, #ffad7f, #e65345 67%, #c83e3d);
+      box-shadow: inset -5px -5px 0 rgba(131, 43, 44, .14);
+    }
+    .melon-brow, .melon-eye, .melon-nose, .melon-mouth {
+      position: absolute;
+      display: block;
+    }
+    .melon-brow {
+      top: 27px;
+      width: 17px;
+      height: 6px;
+      border-top: 2px solid #713a32;
+      border-radius: 50%;
+    }
+    .melon-brow.left { left: 13px; transform: rotate(-8deg); }
+    .melon-brow.right { right: 13px; transform: rotate(8deg); }
+    .melon-eye {
+      top: 33px;
+      width: 14px;
+      height: 13px;
+      border-radius: 50%;
+      background: #fff4dc;
+      box-shadow: inset 0 -2px 0 rgba(80, 46, 37, .16);
+    }
+    .melon-eye.left { left: 14px; }
+    .melon-eye.right { right: 14px; }
+    .melon-eye::after {
+      position: absolute;
+      top: 3px;
+      left: 5px;
+      width: 6px;
       height: 7px;
-      border-bottom: 2px solid #552b28;
       border-radius: 50%;
+      background: #322922;
       content: "";
     }
-    .melon-head::after {
-      position: absolute;
-      top: 39px;
-      left: 39px;
-      width: 9px;
-      height: 4px;
+    .melon-nose {
+      top: 46px;
+      left: 31px;
+      width: 7px;
+      height: 6px;
       border-radius: 50%;
-      background: #f6e5c4;
-      content: "";
+      background: #c9453d;
+    }
+    .melon-mouth {
+      bottom: 15px;
+      left: 23px;
+      width: 24px;
+      height: 10px;
+      border-bottom: 2px solid #71312e;
+      border-radius: 0 0 50% 50%;
     }
     .melon-leaf {
       position: absolute;
       z-index: 3;
-      top: -7px;
-      left: 67px;
-      width: 19px;
-      height: 12px;
+      top: -8px;
+      left: 70px;
+      width: 23px;
+      height: 14px;
       border-radius: 100% 0 100% 0;
-      background: #aad27c;
-      transform: rotate(24deg);
+      background: linear-gradient(135deg, #c0df82, #659c52);
+      transform: rotate(18deg);
     }
     .melon-neck {
       position: absolute;
-      top: 82px;
-      left: 67px;
-      width: 20px;
-      height: 23px;
+      top: 88px;
+      left: 65px;
+      width: 23px;
+      height: 20px;
       background: #d95645;
     }
     .melon-body {
       position: absolute;
-      top: 98px;
-      left: 30px;
-      width: 93px;
+      top: 101px;
+      left: 27px;
+      width: 99px;
       height: 99px;
-      border-radius: 23px 23px 12px 12px;
-      background: linear-gradient(100deg, #182d27 0 46%, #29473a 47% 100%);
+      border-radius: 25px 25px 12px 12px;
+      background:
+        linear-gradient(72deg, transparent 0 39%, rgba(232, 224, 201, .8) 40% 42%, transparent 43%),
+        linear-gradient(108deg, transparent 0 56%, rgba(232, 224, 201, .8) 57% 59%, transparent 60%),
+        linear-gradient(90deg, #20382f 0 47%, #15271f 48% 54%, #2d493c 55% 100%);
       clip-path: polygon(16% 0, 84% 0, 100% 100%, 0 100%);
     }
     .melon-body::before {
       position: absolute;
-      top: 3px;
-      left: 41px;
-      width: 2px;
-      height: 94px;
-      background: rgba(235, 238, 199, .6);
+      top: 1px;
+      left: 37px;
+      width: 25px;
+      height: 37px;
+      background: #f1e7d2;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
       content: "";
     }
     .melon-body::after {
       position: absolute;
-      top: 6px;
-      left: 32px;
-      width: 16px;
-      height: 30px;
-      border-right: 2px solid #eee8d7;
-      border-bottom: 2px solid #eee8d7;
+      top: 14px;
+      left: 45px;
+      width: 10px;
+      height: 55px;
+      background: linear-gradient(#d76250 0 78%, #8e3b32 79%);
+      clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%);
       content: "";
-      transform: skewY(25deg);
     }
     .arm {
       position: absolute;
       z-index: 1;
-      top: 109px;
-      width: 16px;
-      height: 85px;
-      border-radius: 12px;
-      background: #d95645;
+      top: 111px;
+      width: 19px;
+      height: 73px;
+      border: 1px solid rgba(238, 233, 211, .22);
+      border-radius: 12px 12px 9px 9px;
+      background: linear-gradient(90deg, #172b23, #30483b);
       transform-origin: 50% 10%;
     }
-    .arm.left { left: 23px; transform: rotate(13deg); }
-    .arm.right { right: 18px; transform: rotate(-13deg); }
+    .arm::after {
+      position: absolute;
+      bottom: -7px;
+      left: 2px;
+      width: 15px;
+      height: 18px;
+      border-radius: 45% 45% 50% 50%;
+      background: #d95645;
+      content: "";
+    }
+    .arm.left { left: 20px; transform: rotate(13deg); }
+    .arm.right { right: 14px; transform: rotate(-13deg); }
     .watermelon.talking .arm.right { animation: gesture .7s ease-in-out infinite alternate; }
     @keyframes gesture { to { transform: rotate(-48deg) translateY(-5px); } }
     .trousers {
       position: absolute;
-      top: 185px;
-      left: 42px;
-      width: 70px;
-      height: 38px;
+      top: 190px;
+      left: 39px;
+      width: 76px;
+      height: 35px;
       border-radius: 0 0 14px 14px;
-      background: #29312d;
+      background: linear-gradient(90deg, #27342e 0 48%, #1b2822 49% 52%, #303b34 53%);
     }
     .leg {
       position: absolute;
-      top: 214px;
-      width: 21px;
-      height: 39px;
+      top: 218px;
+      width: 23px;
+      height: 34px;
       border-radius: 0 0 10px 10px;
-      background: #26352e;
+      background: linear-gradient(90deg, #1d2c25, #334037);
     }
-    .leg.left { left: 48px; }
-    .leg.right { right: 48px; }
+    .leg.left { left: 47px; }
+    .leg.right { right: 46px; }
     .shoe {
       position: absolute;
       bottom: 2px;
@@ -393,8 +441,8 @@
       border-radius: 8px 10px 3px 4px;
       background: #a4744f;
     }
-    .shoe.left { left: 38px; }
-    .shoe.right { right: 37px; transform: scaleX(-1); }
+    .shoe.left { left: 37px; }
+    .shoe.right { right: 36px; transform: scaleX(-1); }
     .watermelon-label {
       position: absolute;
       right: 1px;
@@ -562,7 +610,7 @@
     <section class="intro" aria-labelledby="pageTitle">
       <p class="eyebrow">Un amore · un segreto · una scelta</p>
       <h1 id="pageTitle">Il tradimento <span>di Fragola</span></h1>
-      <p class="subtitle">Fragola e Banana sembravano una coppia perfetta. Poi è arrivato Anguria: bello, ricco e abituato ad avere tutto.</p>
+      <p class="subtitle">Fragola, lui, e Banana, la sua fidanzata, sembravano una coppia perfetta. Poi è arrivato Anguria: bello, ricco e abituato ad avere tutto.</p>
     </section>
 
     <section class="story-layout" aria-label="Storia interattiva">
@@ -571,7 +619,7 @@
         <div class="floor" aria-hidden="true"></div>
         <span class="chapter-stamp" id="chapterStamp">Capitolo 01 · L'incontro</span>
         <div class="photo-wrap">
-          <img src="image.png" alt="Fragola in giacca elegante accanto a Banana, la sua fidanzata">
+          <img src="image.png" alt="Fragola, uomo in giacca elegante, accanto a Banana, la sua fidanzata">
         </div>
         <div class="speech" id="speechBubble" aria-live="polite">
           <span class="speaker" id="bubbleSpeaker">Fragola</span>
@@ -580,7 +628,16 @@
 
         <div class="watermelon" id="watermelon" aria-label="Anguria, personaggio animato">
           <span class="melon-leaf" aria-hidden="true"></span>
-          <span class="melon-head" aria-hidden="true"></span>
+          <span class="melon-head" aria-hidden="true">
+            <span class="melon-face">
+              <span class="melon-brow left"></span>
+              <span class="melon-brow right"></span>
+              <span class="melon-eye left"></span>
+              <span class="melon-eye right"></span>
+              <span class="melon-nose"></span>
+              <span class="melon-mouth"></span>
+            </span>
+          </span>
           <span class="melon-neck" aria-hidden="true"></span>
           <span class="arm left" aria-hidden="true"></span>
           <span class="arm right" aria-hidden="true"></span>
@@ -647,7 +704,7 @@
       {
         chapter: "La tentazione",
         title: "Messaggi dopo mezzanotte",
-        copy: "Gli inviti diventano segreti, i regali sempre più costosi. Fragola dice a Banana che è solo stress da lavoro, ma ormai ogni notifica le fa battere il cuore.",
+        copy: "Gli inviti diventano segreti, i regali sempre più costosi. Fragola dice a Banana che è solo stress da lavoro, ma ormai ogni notifica gli fa battere il cuore.",
         quote: "«Non devi dirglielo. Quello che non sa non può ferirlo.»",
         quoteBy: "Anguria",
         speaker: "Anguria",
@@ -667,7 +724,7 @@
       {
         chapter: "Il confronto",
         title: "Nessun lusso cancella il dolore",
-        copy: "Fragola ammette di aver tradito Banana. Anguria le offre una vita piena di agi, ma lei capisce che una promessa di lusso non può riparare ciò che ha rotto.",
+        copy: "Fragola ammette di aver tradito Banana. Anguria gli offre una vita piena di agi, ma lui capisce che una promessa di lusso non può riparare ciò che ha rotto.",
         quote: "«I regali non sono una risposta. Dimmi cosa vuoi davvero.»",
         quoteBy: "Fragola",
         speaker: "Fragola",
@@ -677,7 +734,7 @@
       {
         chapter: "La scelta",
         title: "Ricominciamo da noi",
-        copy: "Banana sceglie di chiudere la relazione: perdonare non significa restare. Fragola rinuncia alla scorciatoia scintillante e si assume la responsabilità delle proprie scelte. Da qui, ciascuno riparte per conto suo.",
+        copy: "Banana, la fidanzata, sceglie di chiudere la relazione: lei sa che perdonare non significa restare. Fragola rinuncia alla scorciatoia scintillante e si assume la responsabilità delle proprie scelte. Da qui, ciascuno riparte per conto suo.",
         quote: "«Ti auguro di trovare quello che cerchi. Io scelgo me.»",
         quoteBy: "Banana",
         speaker: "Banana",
