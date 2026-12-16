@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17251e">
-  <title>Il tradimento di Fragola — una storia 2D</title>
+  <title>Il tradimento di Banana — una storia 2D</title>
   <style>
     :root {
       color-scheme: dark;
@@ -609,8 +609,8 @@
 
     <section class="intro" aria-labelledby="pageTitle">
       <p class="eyebrow">Un amore · un segreto · una scelta</p>
-      <h1 id="pageTitle">Il tradimento <span>di Fragola</span></h1>
-      <p class="subtitle">Fragola, lui, e Banana, la sua fidanzata, sembravano una coppia perfetta. Poi è arrivato Anguria: bello, ricco e abituato ad avere tutto.</p>
+      <h1 id="pageTitle">Il tradimento <span>di Banana</span></h1>
+      <p class="subtitle">Fragola, lui, e Banana, la sua fidanzata, sembravano una coppia perfetta. Poi nella loro vita è arrivato Anguria: bello, ricco e abituato ad avere tutto.</p>
     </section>
 
     <section class="story-layout" aria-label="Storia interattiva">
@@ -622,8 +622,8 @@
           <img src="image.png" alt="Fragola, uomo in giacca elegante, accanto a Banana, la sua fidanzata">
         </div>
         <div class="speech" id="speechBubble" aria-live="polite">
-          <span class="speaker" id="bubbleSpeaker">Fragola</span>
-          <p id="bubbleText">Una cena di lavoro, tutto qui. Non c'è niente di cui preoccuparsi.</p>
+          <span class="speaker" id="bubbleSpeaker">Banana</span>
+          <p id="bubbleText">È solo una cena di lavoro, Fragola. Non c'è niente di cui preoccuparsi.</p>
         </div>
 
         <div class="watermelon" id="watermelon" aria-label="Anguria, personaggio animato">
@@ -660,8 +660,8 @@
         <div class="progress-track" role="progressbar" aria-label="Avanzamento della storia" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" id="progressBar">
           <div class="progress-fill" id="progressFill"></div>
         </div>
-        <h2 id="sceneTitle">Un invito scintillante</h2>
-        <p class="scene-copy" id="sceneCopy">Fragola lavora nello studio di design di Banana. A una serata di gala incontra Anguria, affascinante imprenditore con un attico da sogno e un sorriso che promette il mondo.</p>
+        <h2 id="sceneTitle">Una coppia collaudata</h2>
+        <p class="scene-copy" id="sceneCopy">Fragola e Banana stanno insieme da tempo. A una serata di gala, Banana conosce Anguria, affascinante imprenditore con un attico da sogno e un sorriso che promette il mondo.</p>
         <blockquote class="quote" id="sceneQuote">
           «Con me non ti mancherà mai niente.»
           <span class="quote-by" id="quoteBy">Anguria</span>
@@ -692,19 +692,19 @@
   <script>
     const scenes = [
       {
-        chapter: "L'incontro",
-        title: "Un invito scintillante",
-        copy: "Fragola lavora nello studio di design di Banana. A una serata di gala incontra Anguria, affascinante imprenditore con un attico da sogno e un sorriso che promette il mondo.",
+        chapter: "La scintilla",
+        title: "Una coppia collaudata",
+        copy: "Fragola e Banana stanno insieme da tempo. A una serata di gala, Banana conosce Anguria, affascinante imprenditore con un attico da sogno e un sorriso che promette il mondo.",
         quote: "«Con me non ti mancherà mai niente.»",
         quoteBy: "Anguria",
-        speaker: "Fragola",
-        dialogue: "Una cena di lavoro, tutto qui. Non c'è niente di cui preoccuparsi.",
-        watermelon: "Piacere, Fragola. La città è più bella quando la guardi dall'alto."
+        speaker: "Banana",
+        dialogue: "È solo una cena di lavoro, Fragola. Non c'è niente di cui preoccuparsi.",
+        watermelon: "Piacere, Banana. La città è più bella quando la guardi dall'alto."
       },
       {
         chapter: "La tentazione",
         title: "Messaggi dopo mezzanotte",
-        copy: "Gli inviti diventano segreti, i regali sempre più costosi. Fragola dice a Banana che è solo stress da lavoro, ma ormai ogni notifica gli fa battere il cuore.",
+        copy: "Gli inviti di Anguria diventano segreti, i regali sempre più costosi. Banana dice a Fragola che è solo stress da lavoro, ma ormai ogni notifica le fa battere il cuore.",
         quote: "«Non devi dirglielo. Quello che non sa non può ferirlo.»",
         quoteBy: "Anguria",
         speaker: "Anguria",
@@ -714,31 +714,31 @@
       {
         chapter: "La scoperta",
         title: "Una verità sullo schermo",
-        copy: "Una sera Banana vede per caso un messaggio di Anguria. Il silenzio in casa pesa più di qualsiasi litigio: le bugie hanno appena tolto fiducia a entrambi.",
-        quote: "«Dimmi che non è quello che sembra.»",
-        quoteBy: "Banana",
-        speaker: "Banana",
-        dialogue: "Fragola… chi è Anguria? Dimmi la verità, ti prego.",
+        copy: "Una sera Fragola vede per caso un messaggio di Anguria sul telefono di Banana. Il silenzio in casa pesa più di qualsiasi litigio: ora ha capito che la fiducia è stata tradita.",
+        quote: "«Banana… dimmi che non è quello che sembra.»",
+        quoteBy: "Fragola",
+        speaker: "Fragola",
+        dialogue: "Banana, chi è Anguria? Dimmi la verità, ti prego.",
         watermelon: "Ops. Forse avrei dovuto essere più discreto."
       },
       {
         chapter: "Il confronto",
         title: "Nessun lusso cancella il dolore",
-        copy: "Fragola ammette di aver tradito Banana. Anguria gli offre una vita piena di agi, ma lui capisce che una promessa di lusso non può riparare ciò che ha rotto.",
-        quote: "«I regali non sono una risposta. Dimmi cosa vuoi davvero.»",
-        quoteBy: "Fragola",
-        speaker: "Fragola",
-        dialogue: "Mi dispiace, Banana. Non posso chiederti di fidarti di nuovo come se niente fosse.",
-        watermelon: "Ti avevo promesso tutto. Non basta?"
+        copy: "Banana ammette di aver tradito Fragola con Anguria. Anguria le ha promesso una vita piena di agi, ma Fragola capisce che il lusso non cancella le bugie né il dolore.",
+        quote: "«Mi dispiace, Fragola. Avrei dovuto dirti la verità.»",
+        quoteBy: "Banana",
+        speaker: "Banana",
+        dialogue: "Ho sbagliato, Fragola. Non volevo ferirti, ma ti ho mentito.",
+        watermelon: "Posso darle tutto quello che desidera."
       },
       {
         chapter: "La scelta",
-        title: "Ricominciamo da noi",
-        copy: "Banana, la fidanzata, sceglie di chiudere la relazione: lei sa che perdonare non significa restare. Fragola rinuncia alla scorciatoia scintillante e si assume la responsabilità delle proprie scelte. Da qui, ciascuno riparte per conto suo.",
-        quote: "«Ti auguro di trovare quello che cerchi. Io scelgo me.»",
-        quoteBy: "Banana",
-        speaker: "Banana",
-        dialogue: "È finita, Fragola. Ma almeno adesso posso ricominciare senza bugie.",
+        title: "Una nuova partenza",
+        copy: "Fragola decide di chiudere la relazione: perdonare non significa dover restare. Banana dovrà assumersi la responsabilità delle sue scelte, mentre Fragola riparte per conto suo, senza più bugie.",
+        quote: "«Ti ho amato, Banana. Ma adesso scelgo di andare avanti.»",
+        quoteBy: "Fragola",
+        speaker: "Fragola",
+        dialogue: "È finita, Banana. Ho bisogno di ricominciare senza bugie.",
         watermelon: "A quanto pare, non tutto si può comprare."
       }
     ];
